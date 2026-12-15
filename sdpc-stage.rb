@@ -6,14 +6,14 @@
 class SdpcStage < Formula
   desc "Manage content in multi platforms."
   homepage "https://github.com/SplashtopInc/homebrew-workspace"
-  version "0.1.198-stage-1.0.102.76"
+  version "0.1.199-stage-1.0.102.77"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://download.stage.ztw.splashtop.com/sdpc/stage/darwin/arm64/sdpc-darwin-arm64-0.1.198-stage-1.0.102.76.zip"
-      sha256 "80ec30df2f4e9037c621940b749ef805938b368cdaae06fd7e4977e5c79569a1"
+      url "https://download.stage.ztw.splashtop.com/sdpc/stage/darwin/arm64/sdpc-darwin-arm64-0.1.199-stage-1.0.102.77.zip"
+      sha256 "19ce9180055d6c6bf67ce6824c5a21e146e2f67d7478a6415ad32c6fc75aa7e9"
 
       def install
         bin.install "sdpc-darwin-arm64" => "sdpc"
@@ -26,8 +26,8 @@ class SdpcStage < Formula
       end
     end
     if Hardware::CPU.intel?
-      url "https://download.stage.ztw.splashtop.com/sdpc/stage/darwin/amd64/sdpc-darwin-amd64-0.1.198-stage-1.0.102.76.zip"
-      sha256 "37c3bb295be1ccfac80dedbd1765c7c89222f0c995bc76eacdb2d568db4c70b4"
+      url "https://download.stage.ztw.splashtop.com/sdpc/stage/darwin/amd64/sdpc-darwin-amd64-0.1.199-stage-1.0.102.77.zip"
+      sha256 "88f234ad186200ff945bfffca0f725180280b934a02d3d4a63638beb16b91e29"
 
       def install
         bin.install "sdpc-darwin-amd64" => "sdpc"
