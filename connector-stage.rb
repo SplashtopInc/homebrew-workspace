@@ -6,22 +6,22 @@
 class ConnectorStage < Formula
   desc "Manage content in multi platforms."
   homepage "https://github.com/SplashtopInc/homebrew-workspace"
-  version "1.0.102.001"
+  version "1.0.103.001"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://download.stage.ztw.splashtop.com/connector/stage/darwin/arm64/connector-arm64-1.0.27-233-ztw-stage-1.0.102.001"
-      sha256 "0ae2416a1b33eb5a14ed36b6d328f415c7a1057e4783ad91a1f48d9cd6dfbdce"
+      url "https://download.stage.ztw.splashtop.com/connector/stage/darwin/arm64/connector-arm64-1.0.27-234-ztw-stage-1.0.103.001"
+      sha256 "d39f491448deb04c1a03f4f12486426d4d585382a819305168505099a645ea1e"
 
       def install
         bin.install Dir["*"].first => "connector"
       end
     end
     if Hardware::CPU.intel?
-      url "https://download.stage.ztw.splashtop.com/connector/stage/darwin/amd64/connector-amd64-1.0.27-233-ztw-stage-1.0.102.001"
-      sha256 "73845d06558d177852a35653f44d04068dde6e3bbe963f544a8a14a36ac72c84"
+      url "https://download.stage.ztw.splashtop.com/connector/stage/darwin/amd64/connector-amd64-1.0.27-234-ztw-stage-1.0.103.001"
+      sha256 "fdb777aa8edf2a716a3a49aea13488dba211913de858e33af8eb11c3395dc273"
 
       def install
         bin.install Dir["*"].first => "connector"
